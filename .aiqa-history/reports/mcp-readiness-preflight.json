@@ -1,0 +1,19 @@
+{
+  "ok": false,
+  "stage": "mcp_readiness_preflight",
+  "framework_path": "/tmp/does-not-exist",
+  "checks": {
+    "framework_path": {
+      "ok": false,
+      "message": "Framework path does not exist or is not a folder."
+    }
+  },
+  "typescript_errors": [],
+  "next_actions": [
+    "Correct the framework_path in GUI.",
+    "Retry Prepare Playwright MCP assist."
+  ],
+  "action_required": true,
+  "message": "MCP readiness preflight failed because the framework path is invalid.",
+  "recommended_user_message": "Please select the actual Playwright framework root folder and retry MCP assist."
+}

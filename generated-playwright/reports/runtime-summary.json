@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "current": {
+    "id": 6,
+    "ts": "2026-07-01T18:42:58.676155+00:00",
+    "epoch_ms": 1782931378676,
+    "stage": "existing_framework_full_control_fix",
+    "status": "warning",
+    "progress": 100,
+    "feature": "",
+    "source_type": "",
+    "message": "AI full-control framework fix could not safely change files. Review provider connectivity, patch plan, or provide human guidance.",
+    "details": {
+      "changed_files": []
+    }
+  },
+  "event_count": 6,
+  "by_stage": {
+    "ai_provider": 4,
+    "existing_framework_full_control_fix": 2
+  },
+  "by_status": {
+    "warning": 4,
+    "ok": 1,
+    "running": 1
+  },
+  "recent_errors": [],
+  "slow_or_waiting_events": [
+    {
+      "id": 1,
+      "ts": "2026-07-01T16:03:10.330444+00:00",
+      "epoch_ms": 1782921790330,
+      "stage": "ai_provider",
+      "status": "warning",
+      "progress": 100,
+      "feature": "",
+      "source_type": "",
+      "message": "deepseek is selected, but backend found missing API key/base URL/model. API providers do not need Codex login.",
+      "details": {
+        "provider": "deepseek",
+        "connection_status": "missing_configuration"
+      }
+    },
+    {
+      "id": 2,
+      "ts": "2026-07-01T16:03:10.336739+00:00",
+      "epoch_ms": 1782921790336,
+      "stage": "ai_provider",
+      "status": "warning",
+      "progress": 100,
+      "feature": "",
+      "source_type": "",
+      "message": "openai is selected, but backend found missing API key/base URL/model. API providers do not need Codex login.",
+      "details": {
+        "provider": "openai",
+        "connection_status": "missing_configuration"
+      }
+    },
+    {
+      "id": 3,
+      "ts": "2026-07-01T16:03:10.342412+00:00",
+      "epoch_ms": 1782921790342,
+      "stage": "ai_provider",
+      "status": "ok",
+      "progress": 100,
+      "feature": "",
+      "source_type": "",
+      "message": "Rule-based mode is active. No Codex login or API key is used.",
+      "details": {
+        "provider": "deterministic",
+        "connection_status": "ready_no_external_ai"
+      }
+    },
+    {
+      "id": 4,
+      "ts": "2026-07-01T16:03:10.348045+00:00",
+      "epoch_ms": 1782921790348,
+      "stage": "ai_provider",
+      "status": "warning",
+      "progress": 100,
+      "feature": "",
+      "source_type": "",
+      "message": "Codex is selected, but backend could not confirm an authenticated Codex CLI session on this machine.",
+      "details": {
+        "provider": "codex",
+        "connection_status": "not_connected"
+      }
+    }
+  ],
+  "self_learning_suggestions": [],
+  "log_file": "/mnt/data/full_control_work/.qa-cache/runtime/runtime-events.jsonl",
+  "live_console_file": "/mnt/data/full_control_work/generated-playwright/reports/runtime-live-console.html",
+  "grafana_url": "http://localhost:3001",
+  "prometheus_targets_url": "http://localhost:9090/targets",
+  "local_metrics_url": "http://127.0.0.1:8080/metrics"
+}
